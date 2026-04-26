@@ -1,0 +1,9 @@
+/.cache
+/.env
+/.local
+/.template
+/213
+/logs
+/pebble-python-config.json
+/pebblehost.yml
+/requirements.txt
